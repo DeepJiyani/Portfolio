@@ -1,0 +1,358 @@
+{
+  "personal": {
+    "name": "Deep Jiyani",
+    "role": "AI / ML Engineer | Generative AI & Full-Stack Development",
+    "location": "Surat, Gujarat, India",
+    "current_status": "Open to AI/ML Engineering & Software Engineering roles",
+    "summary": "I’m an AI / ML Engineer focused on Generative AI, conversational AI, and full-stack development, with hands-on experience building practical systems for real-world business problems.",
+    "career_duration_note": "Deep is graduating in 2026 (B.E. 2022-2026) and has been working as an ML & AI Engineer at Qwesys since Jan 2026, preceded by two 15-day internships in mid-2025. He does NOT have 'several years of experience' or have spent 'the last few years' working professionally."
+  },
+  "contact": {
+    "email": "deepj2510@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/deep-jiyani2510",
+    "linkedin_handle": "www.linkedin.com/in/deep-jiyani2510"
+  },
+  "current_experience": {
+    "company": "Qwesys Digital Solutions",
+    "role": "ML & AI Engineer",
+    "period": "Jan 2026 – Present",
+    "responsibilities": [
+      "Engineered AI-enabled business workflows combining LLM inference, conversational state, API integrations, and ERP-related operations, including the NoteKar bookkeeping platform.",
+      "Developed WhatsApp-connected business automation that transforms conversational inputs into structured data and downstream business actions, with multilingual workflow support.",
+      "Worked across AI, ERP, messaging, and backend components using Python/FastAPI, Frappe/ERPNext, Redis, and WhatsApp APIs."
+    ],
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "NVIDIA NIM",
+      "Frappe Framework",
+      "ERPNext",
+      "Redis",
+      "WhatsApp APIs"
+    ]
+  },
+  "previous_experience": [
+    {
+      "company": "DNJ TECHX",
+      "role": "Software Engineer Trainee",
+      "period": "Jul 2025 (15 days)",
+      "notes": "Short-term training role (15 days). Minimal factual listing only; no detailed responsibilities. Never claim Git, GitHub, or specific technical tools were used here."
+    },
+    {
+      "company": "ByteWhales Infotech",
+      "role": "Frontend Developer Intern",
+      "period": "Jun 2025 (15 days)",
+      "notes": "Short-term internship role (15 days). Minimal factual listing only; no detailed responsibilities. Never claim Git, GitHub, or specific technical tools were used here."
+    }
+  ],
+  "education": {
+    "degree": "B.E. in Computer Engineering",
+    "institution": "S. S. Atmanand Saraswati Institute of Technology, Surat (GTU)",
+    "period": "2022–2026",
+    "cgpa": "8.68/10",
+    "notes": "Degree is B.E. (Bachelor of Engineering) in Computer Engineering. Deep does NOT have a B.Tech degree and does NOT have a formal specialization in AI & Machine Learning. No coursework or academic awards invented."
+  },
+  "certifications": [
+    {
+      "name": "The AI Engineer Course 2026: Complete AI Engineer Bootcamp",
+      "issuer": "Udemy / 365 Careers",
+      "duration": "29.5 hours"
+    },
+    {
+      "name": "Code Unnati Foundation Course",
+      "issuer": "SAP / Edunet Foundation",
+      "period": "2023–2024",
+      "details": "Foundation Course on Python Programming, Data Analysis with Python, Artificial Intelligence and SAP Conversational AI Chatbot during 2023-24 under Code Unnati Program, a CSR initiative of SAP and implemented by Edunet Foundation."
+    }
+  ],
+  "technical_skills": {
+    "ai_ml": [
+      "LLM integration",
+      "Generative AI",
+      "Conversational AI",
+      "Prompt engineering",
+      "Vibe-coding",
+      "STT",
+      "Structured output",
+      "Intent routing",
+      "Ollama",
+      "Llama 3",
+      "Indic Conformer",
+      "Mixtral",
+      "NVIDIA NIM",
+      "PyTorch",
+      "YOLOv8",
+      "OpenCV",
+      "NL-to-SQL"
+    ],
+    "programming_backend": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "FastAPI",
+      "NestJS",
+      "Node.js",
+      "REST APIs",
+      "WebSockets"
+    ],
+    "frontend_mobile": [
+      "React",
+      "Next.js",
+      "Electron",
+      "Flutter",
+      "Tailwind CSS",
+      "CustomTkinter"
+    ],
+    "data_enterprise": [
+      "PostgreSQL",
+      "MariaDB",
+      "MySQL",
+      "MS SQL Server",
+      "SQLite",
+      "Redis",
+      "Drizzle ORM",
+      "Frappe Framework",
+      "ERPNext"
+    ],
+    "integration_tools": [
+      "WhatsApp Business Cloud API",
+      "Evolution API",
+      "Puppeteer",
+      "Git",
+      "GitHub",
+      "NumPy",
+      "pandas",
+      "Arduino",
+      "Sensor interfacing"
+    ]
+  },
+  "version_control_and_code_management": {
+    "git": {
+      "skill": "Git",
+      "role": "Source control / version control technical skill",
+      "usage": "Used across personal and professional development work for tracking code changes and version management.",
+      "relevance_to_notekar": "Particularly relevant to NoteKar, where development is conducted in a local development environment and the codebase is version-controlled with Git."
+    },
+    "github": {
+      "platform": "GitHub",
+      "role": "Code management and repository platform",
+      "usage": "Used as the repository/code-management platform for development work.",
+      "relevance_to_notekar": "NoteKar's code is managed on GitHub, serving as part of the workflow used to manage code between local development and the deployment server."
+    },
+    "boundaries": {
+      "no_internship_claims": "Git/GitHub usage is NOT documented for the short 15-day internships at DNJ TECHX or ByteWhales Infotech; never claim Git or GitHub was used in those roles.",
+      "no_unsupported_platforms": "Never claim GitLab or Bitbucket usage. Never claim public GitHub repositories or pull request pipelines as documented workflows."
+    }
+  },
+  "frappe_erpnext_architecture": {
+    "frappe_framework": {
+      "definition": "Frappe Framework is a full-stack open-source web framework written in Python and JavaScript that powers ERPNext.",
+      "deep_usage": "Deep uses Frappe Framework as part of NoteKar's backend and business layer, connecting it with the conversational and API workflow.",
+      "distinction": "Distinguish between general Frappe capabilities (DocTypes, ORM, permissions) and Deep's personal implementation. Do not invent undocumented DocTypes, custom audit modules, or business reports."
+    },
+    "erpnext": {
+      "definition": "ERPNext is an open-source enterprise resource planning system built on the Frappe Framework.",
+      "role_in_notekar": "Acts as the application and ERP/business layer in NoteKar, receiving processed actions from the conversational layer to execute business operations.",
+      "architecture_flow": "WhatsApp -> backend / FastAPI -> local Qwen model -> structured intent/output -> Frappe / ERPNext -> business operation / response."
+    },
+    "relationship_to_git_and_github": {
+      "concept": "Frappe/ERPNext is the application/ERP layer used by NoteKar. Git/GitHub is the version-control and code-management layer used to manage the project code.",
+      "workflow": "Frappe/ERPNext development is performed in the local development environment. Changes to the project code are managed through Git and GitHub. The GitHub-managed code is used as part of the workflow for deployment to the server."
+    }
+  },
+  "notekar_development_and_deployment": {
+    "development_environment": {
+      "type": "Local development environment",
+      "description": "NoteKar is developed in a local development environment. The local environment includes the backend/application components and Frappe/ERPNext environment used while developing the system.",
+      "components": [
+        "Python / FastAPI backend",
+        "Local Qwen model / Local LLM for conversational intent and entity extraction",
+        "Frappe Framework / ERPNext environment for business operations",
+        "Redis for conversational state and caching",
+        "MariaDB for business data persistence",
+        "WhatsApp API integration",
+        "Flutter companion mobile app"
+      ],
+      "code_management": "Development changes are version-controlled through Git and managed on GitHub."
+    },
+    "deployment_workflow": {
+      "overview": "LOCAL DEVELOPMENT → Git version control → GitHub repository → server deployment.",
+      "local_development": "Development and testing are conducted locally.",
+      "code_management": "Code is committed and version-controlled with Git, and managed on GitHub.",
+      "server_deployment": "The application and developed code are subsequently deployed to a server using the GitHub-managed workflow.",
+      "infrastructure_boundaries": "The exact server provisioning mechanism, hosting provider, or infrastructure setup is intentionally NOT documented in the profile. The workflow is strictly: LOCAL DEVELOPMENT → Git version control → GitHub repository → server deployment."
+    }
+  },
+  "featured_projects": [
+    {
+      "id": "notekar",
+      "name": "NoteKar",
+      "type": "Conversational Commerce / ERP",
+      "current_llm": "Local Qwen Model / Local LLM (NoteKar currently uses a local Qwen model for language understanding and intent recognition, not NVIDIA NIM).",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Local Qwen Model / Local LLM",
+        "Frappe Framework / ERPNext",
+        "Flutter",
+        "MariaDB",
+        "Redis",
+        "WhatsApp API",
+        "OCR / Image Content Extraction",
+        "Git",
+        "GitHub"
+      ],
+      "description": "NoteKar is an AI-powered WhatsApp bookkeeping and enterprise automation system that turns natural-language text, voice, and image-based inputs into structured business operations. It connects conversational input with backend workflows and ERP data.",
+      "workflow_and_architecture": [
+        "WhatsApp text / voice / image -> FastAPI backend -> input processing / OCR where required -> Local Qwen LLM -> structured intent and data -> Frappe / ERPNext -> business operation / response.",
+        "Conversational workflows for bookkeeping, customer, inventory, reminder, and other business operations.",
+        "Local Qwen-based LLM processing for intent recognition, conversational context (Redis), and structured outputs.",
+        "OCR-based content extraction from images, allowing relevant information from image inputs to be extracted and incorporated into the workflow as a current capability.",
+        "Backend integration with Frappe / ERPNext, with Redis supporting conversational state and MariaDB supporting persistent ERP data."
+      ],
+      "development_and_deployment": [
+        "Developed in a local development environment that includes the backend/application components and the Frappe/ERPNext environment.",
+        "Code changes are version-controlled with Git and managed on GitHub.",
+        "The application is subsequently deployed to a server using the GitHub-managed workflow.",
+        "High-level workflow: LOCAL DEVELOPMENT → Git version control → GitHub repository → server deployment.",
+        "Exact server provisioning details or hosting infrastructure are intentionally not documented in the profile."
+      ],
+      "git_and_frappe_relationship": "Frappe/ERPNext is the application/ERP layer, while Git/GitHub is the code-management layer. Frappe/ERPNext development is done locally, version-controlled with Git/GitHub, and deployed to the server."
+    },
+    {
+      "id": "textile_mes",
+      "name": "Textile MES",
+      "full_name": "Textile MES (Manufacturing Execution System)",
+      "type": "Manufacturing / Full-Stack",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "NestJS",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Redis",
+        "Flutter",
+        "Git"
+      ],
+      "description": "Textile MES is a multi-platform Manufacturing Execution System built for textile wet processing. It connects operational workflows across inwarding, lab trials, recipes, production planning, machine execution, and outward dispatch.",
+      "workflow_and_architecture": [
+        "Supports textile wet-processing workflows from inwarding and lab trials through production planning, machine execution, and outward dispatch.",
+        "Connects web and mobile interfaces with backend services through APIs.",
+        "Implements role-based workflows for different operational users.",
+        "Supports live planning, production tracking, and traceability across the manufacturing workflow."
+      ],
+      "constraints": "Does NOT use QR-code scanning. Does NOT claim Industrial IoT. Stack is strictly Next.js, TypeScript, NestJS, PostgreSQL, Drizzle ORM, Redis, and Flutter (not React, Python, or FastAPI)."
+    },
+    {
+      "id": "virtulinked_ai",
+      "name": "VirtuLinked AI",
+      "type": "Local LLM / Automation",
+      "stack": [
+        "Electron",
+        "React",
+        "Node.js",
+        "TypeScript",
+        "Ollama",
+        "Mixtral",
+        "Puppeteer",
+        "SQLite",
+        "Git"
+      ],
+      "description": "VirtuLinked AI is a desktop outreach platform for prospect management and personalized B2B outreach, using local language models to assist with context-aware message drafting and browser-based workflows.",
+      "workflow_and_architecture": [
+        "Electron desktop application for prospect management and outreach workflows.",
+        "Mixtral is integrated through Ollama for context-aware message drafting.",
+        "Puppeteer supports browser automation for outreach workflows.",
+        "Persistent lead data and IPC-based background workers support the desktop application's workflow."
+      ],
+      "constraints": "Does not claim quantified privacy or security guarantees, and does not claim zero cloud exposure."
+    },
+    {
+      "id": "smart_ai_image_cropper",
+      "name": "Smart AI Image Cropper",
+      "type": "Computer Vision / YOLO",
+      "stack": [
+        "Python",
+        "YOLOv8",
+        "PyTorch",
+        "OpenCV",
+        "CustomTkinter",
+        "Git"
+      ],
+      "description": "Smart AI Image Cropper is a subject-aware batch image processing tool that uses object detection to identify important visual subjects and generate intelligent crops for different image formats.",
+      "workflow_and_architecture": [
+        "YOLOv8-based object detection identifies the important subject within an image.",
+        "OpenCV is used for image processing and orientation correction.",
+        "Intelligent crop calculation preserves the relevant subject across different image aspect ratios.",
+        "A multithreaded desktop interface supports high-resolution batch processing without blocking user interaction."
+      ],
+      "constraints": "Does not claim model accuracy, mAP, precision percentages (such as 99.4%), or production performance claims."
+    }
+  ],
+  "additional_projects": [
+    {
+      "id": "edi_migration_chatbot",
+      "name": "EDI & Migration Chatbot",
+      "type": "Enterprise AI / Data Migration",
+      "resume_status": "Not in Deep's current resume; kept strictly grounded in verified facts only.",
+      "stack": [
+        "Python",
+        "EDI Standards",
+        "Schema Mapping",
+        "Data Validation"
+      ],
+      "description": "EDI & Migration Chatbot is an assistant designed to help process structured EDI documents, interpret schemas, and guide data transformation and validation for migration workflows.",
+      "workflow_and_architecture": [
+        "EDI / migration input -> document / data interpretation -> structured transformation / validation -> migration-oriented output or guidance.",
+        "Assists with interpreting structured EDI documents and transaction definitions.",
+        "Supports schema mapping and data transformation workflows for migration tasks.",
+        "Provides validation checks against structured document schemas and data formats.",
+        "Delivers conversational guidance to help engineers navigate document specifications and migration requirements."
+      ],
+      "constraints": "Strictly limited to verified project facts. Does not claim RAG, LangChain, cloud migration, specific enterprise integrations, or quantified onboarding improvements."
+    },
+    {
+      "id": "alcohol_sensing_helmet",
+      "name": "Alcohol-Sensing Helmet",
+      "type": "IoT / Embedded Systems",
+      "stack": [
+        "Arduino Nano",
+        "MQ3 / MQ135",
+        "Embedded Systems",
+        "Sensor Interfacing"
+      ],
+      "description": "An IoT-based safety prototype designed to monitor alcohol-related readings and provide alerts when configured thresholds are exceeded.",
+      "workflow_and_architecture": [
+        "Alcohol sensor input -> microcontroller processing -> threshold evaluation -> audible / visual alert.",
+        "Uses alcohol-sensing components for continuous monitoring.",
+        "Evaluates sensor readings against configured threshold values.",
+        "Provides audible and visual alerts when readings exceed the configured threshold.",
+        "Designed as a compact embedded prototype that can be integrated into a conventional helmet."
+      ],
+      "constraints": "Prototype only. Does not claim wireless connectivity, vehicle ignition control, RF telemetry, ESP32, UART, safety certifications, or legal effectiveness."
+    }
+  ],
+  "leadership_and_activities": [
+    {
+      "role": "Event Manager",
+      "event": "GAME-ON 2K26",
+      "organization": "SSASIT",
+      "period": "Feb 2026",
+      "details": "Managed and coordinated event operations for GAME-ON 2K26 at SSASIT."
+    },
+    {
+      "role": "Volunteer, Food & Hospitality",
+      "event": "VIVIR 2K25",
+      "period": "Feb 2025",
+      "details": "Handled volunteer responsibilities in food and hospitality coordination for VIVIR 2K25."
+    },
+    {
+      "role": "Team Manager",
+      "team": "Team SSASIT Spirit 2025-26",
+      "event": "GTU Sports event",
+      "period": "Aug 2025 – Dec 2025",
+      "details": "Served as Team Manager for Team SSASIT Spirit in GTU Sports events."
+    }
+  ]
+}
