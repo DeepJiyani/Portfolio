@@ -625,12 +625,24 @@ const heroVis = document.querySelector('.hero-visual');
 const heroFrame = document.querySelector('.frame');
 if (heroVis && heroFrame) {
   heroVis.addEventListener('mousemove', e => {
+    if (window.innerWidth <= 980) return;
     const r = heroVis.getBoundingClientRect();
     const x = (e.clientX - r.left) / r.width - 0.5;
     const y = (e.clientY - r.top) / r.height - 0.5;
     heroFrame.style.transform = `translateY(-50%) rotateY(${x * 8}deg) rotateX(${-y * 6}deg)`;
   });
   heroVis.addEventListener('mouseleave', () => {
+    if (window.innerWidth <= 980) {
+      heroFrame.style.transform = '';
+      return;
+    }
     heroFrame.style.transform = 'translateY(-50%)';
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth <= 980) {
+      heroFrame.style.transform = '';
+    } else {
+      heroFrame.style.transform = 'translateY(-50%)';
+    }
   });
 }
